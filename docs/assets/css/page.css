@@ -1,0 +1,107 @@
+.pagehead{padding-block:clamp(36px,5vw,64px) clamp(20px,3vw,36px)}
+.pagehead p{margin-top:.6em}
+.docs{display:grid;grid-template-columns:230px 1fr;gap:clamp(28px,5vw,64px);padding-block:8px clamp(44px,7vw,84px)}
+.docs-single{grid-template-columns:1fr}
+.subnav{position:sticky;top:24px;align-self:start;font-size:.95rem}
+.subnav ul{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.subnav a{display:block;padding:6px 14px;color:var(--muted);text-decoration:none;border-left:2px solid transparent;margin-left:-1px}
+.subnav a:hover{color:var(--text)}
+.subnav a[aria-current]{color:var(--text);border-left-color:var(--req-600);font-weight:700}
+.article{min-width:0}
+.article h2{margin-top:2.2em;padding-top:.2em}
+.article>h2:first-child{margin-top:0}
+.article h3{margin-top:1.6em;font-family:var(--body);font-weight:800;font-size:1.05rem}
+.article h4{margin-top:1.1em;font-size:1rem;font-weight:700;color:var(--arc-700)}
+.article li>ul{margin-top:.35em}
+/* Seminar key facts on /training/ (_includes/course-facts.html) */
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;margin:1.2em 0 0;max-width:68ch}
+.facts dt{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding-top:.2em}
+.facts dd{margin:0}
+.facts ul{margin:0;padding-left:1.1em}
+.article p,.article ul,.article ol{margin-top:.8em;max-width:68ch}
+.article ul,.article ol{padding-left:1.3em}
+.article li+li{margin-top:.35em}
+.article table{max-width:68ch}
+.callout{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-top:1.2em;background:var(--surface);max-width:68ch}
+.callout.req{background:var(--req-100);border-color:color-mix(in srgb,var(--req-400) 45%,transparent)}
+.callout.arc{background:var(--arc-100);border-color:color-mix(in srgb,var(--arc-400) 45%,transparent)}
+.callout.fuse{background:var(--fuse-100);border-color:color-mix(in srgb,var(--fuse-400) 45%,transparent)}
+.callout strong{display:block;margin-bottom:4px}
+.callout p{margin:0}
+.steps{counter-reset:s;list-style:none;padding:0;margin-top:1em;max-width:68ch}
+.steps li{counter-increment:s;position:relative;padding:12px 0 12px 50px;border-top:1px solid var(--line);margin:0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:12px;font-family:var(--display);font-size:1.4rem;color:var(--muted);line-height:1.2}
+.steps li strong{display:block}
+
+.event{display:grid;grid-template-columns:auto 1fr;gap:24px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:22px 24px;max-width:760px;box-shadow:var(--shadow);margin-top:1em}
+/* min-width keeps the text column aligned across cards: "28–29" is wider than "2–3". */
+.event .date{font-family:var(--display);line-height:1;text-align:center;padding:6px 16px;border-right:1px solid var(--line);min-width:12rem}
+.event .date b{display:block;font-size:2rem;font-weight:400;margin-top:4px}
+.event .date > span{display:block;font-family:var(--body)}
+.event .date .days,.event .date .year{font-size:1.1rem;font-weight:700;color:var(--text)}
+.event .date .year{margin-top:4px}
+.event h3{font-family:var(--display);font-weight:400;font-size:1.4rem;margin:0}
+.event p{margin-top:.5em;color:var(--muted)}
+.event .cta{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:1.2em}
+.person{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:18px}
+.person .photo{width:84px;height:84px;border-radius:50%;background:var(--arc-100);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:1.6rem;color:var(--arc-700);margin-bottom:12px}
+/* Portraits are 300px squares, shown as 84px circles; the circle's background colour shows while an image loads. */
+.person .photo{overflow:hidden}
+.person .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.person h3{margin:0;font-family:var(--display);font-weight:400;font-size:1.25rem}
+.person p{margin-top:6px;color:var(--muted);font-size:.95rem}
+
+@media (max-width:860px){
+  .docs{grid-template-columns:1fr}.subnav{position:static}
+  .subnav ul{display:flex;flex-wrap:wrap;gap:4px;border:0}.subnav a{border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin:0}
+  .subnav a[aria-current]{border-color:var(--req-600)}
+  .event{grid-template-columns:1fr}.event .date{min-width:0;border-right:0;border-bottom:1px solid var(--line);padding:0 12px 12px 0;text-align:left}
+  .people{grid-template-columns:1fr}
+}
+
+.post-date{color:var(--muted);font-size:.95rem;margin-bottom:.4em}
+.post-list{list-style:none;padding:0;margin-top:0;max-width:68ch}
+.post-list li{padding:14px 0;border-top:1px solid var(--line)}
+.post-list time{display:block;font-size:.85rem;color:var(--muted)}
+.post-list a{font-family:var(--display);font-size:1.35rem;text-decoration:none}
+.post-list p{margin-top:4px;color:var(--muted)}
+.post-back{margin-top:2.5em}
+.lang-badge{font-family:var(--body);display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.lang-de,.lang-en{background:var(--muted);color:var(--surface)}
+.event .badges{display:flex;flex-direction:column;align-items:center;gap:6px;margin:16px 0 0}.event .badges .lang-badge{margin-bottom:0}
+.place-badge{border:1.5px solid var(--line-strong);color:var(--text);background:var(--surface)}
+.article .badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:1.2em 0 1.2em}.article .badges .lang-badge{margin-bottom:0}
+.lang-switch{margin-left:6px;font-size:.9rem;font-weight:600}
+.place-badge{display:inline-flex;align-items:center;gap:6px}
+.pill-icon{display:block;flex:none}
+.pill-icon rect:first-child{stroke:var(--line-strong);stroke-width:.08}
+@media (max-width:860px){.event .badges{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;margin-top:12px}}
+
+.offer{display:grid;grid-template-columns:72px 1fr;gap:24px;align-items:start;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:22px 24px;max-width:760px;box-shadow:var(--shadow);margin-top:1.2em}
+.offer-icon{width:72px;height:72px;display:block;color:var(--arc-700)}.offer-icon .bg{fill:var(--arc-100)}.offer-icon .sh{fill:var(--surface)}.offer-icon .acc{stroke:var(--req-600);stroke-width:3}.offer-icon .acc.thin{stroke-width:2}
+.offer h2{font-family:var(--display);font-weight:400;font-size:1.4rem;margin:0 0 .4em}
+.offer p{margin-top:.6em}
+@media (max-width:600px){.offer{grid-template-columns:1fr;gap:12px}.offer-icon{width:56px;height:56px}}
+
+/* Screenshots in posts: one image per theme, shown to match the page. */
+.article figure.screenshot{margin:1.6em 0 0}
+.article figure.screenshot img{display:block;width:100%;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
+.article figure.screenshot figcaption{margin-top:.6em;color:var(--muted);font-size:.9rem}
+.article .shot-dark{display:none!important}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .article .shot-light{display:none!important}
+  :root:not([data-theme="light"]) .article .shot-dark{display:block!important}
+}
+:root[data-theme="dark"] .article .shot-light{display:none!important}
+:root[data-theme="dark"] .article .shot-dark{display:block!important}
+
+/* Loop diagrams on /idea/. From 600px width their labels are 13px and readable; */
+/* on narrow screens the labels are hidden and the steps list below names the steps. */
+.idea-loop{max-width:600px;margin-top:1.2em}
+.idea-loop svg{display:block;width:100%;height:auto}
+@media (max-width:640px){
+  .idea-loop svg [class^="label-"]{display:none}
+  .idea-loop svg>g>:not([class^="node-"]):not([class^="label-"]){translate:0 14px}
+}

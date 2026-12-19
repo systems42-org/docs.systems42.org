@@ -1,2 +1,14 @@
 # docs.systems42.org
-user guide and reference documentation
+
+User guide and reference documentation of [systems42](https://systems42.org). So far a placeholder page.
+
+The site lives in `docs/`. GitHub Pages builds that folder on every push to `main` with its built-in Jekyll 3 (Settings > Pages: branch `main`, folder `/docs`).
+
+The layout is taken from [systems42.org-site](https://github.com/systems42-org/systems42.org-site). `docs/assets/css/` holds that site's `_sass/` partials as plain CSS, because the built-in Jekyll cannot compile them. When the look or the navigation changes there, change it here too.
+
+Build it locally as GitHub does (needs Docker), into `_site/`:
+
+```
+docker run --rm --platform linux/amd64 -v "$PWD":/w -w /w/docs --entrypoint github-pages ghcr.io/actions/jekyll-build-pages:v1.0.13 build -s /w/docs -d /w/_site
+python3 -m http.server 4243 -d _site   # http://localhost:4243
+```

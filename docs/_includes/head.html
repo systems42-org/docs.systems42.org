@@ -1,0 +1,15 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0D1727">
+<script>try{var t=localStorage.getItem('s42-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}</script>
+<title>{{ page.title }} | systems42</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/img/favicon.ico' | relative_url }}" sizes="32x32">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<link rel="preload" href="{{ '/assets/fonts/LibreCaslonText-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/AtkinsonHyperlegibleNext-variable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{% assign sheets = "tokens,base,chrome,page" | split: "," %}{% for s in sheets %}<link rel="stylesheet" href="{{ '/assets/css/' | append: s | append: '.css' | relative_url }}">
+{% endfor %}

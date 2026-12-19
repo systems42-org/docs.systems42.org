@@ -1,0 +1,20 @@
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="{{ site.main_site }}/">
+      <img src="{{ '/assets/img/logo.svg' | relative_url }}" alt="" width="38" height="38">
+      systems<span class="num">42</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      {% for item in site.data.nav.primary %}{% include nav-link.html item=item %}{% endfor %}
+    </nav>
+    <div class="mast-right">
+      <button class="btn-42" type="button" data-pop="family-pop" aria-expanded="false" aria-haspopup="true" aria-controls="family-pop" title="The 42 family">42</button>
+      {% include family-menu.html %}
+      <button class="icon-btn more-open" type="button" data-pop="more-pop" aria-expanded="false" aria-haspopup="true" aria-controls="more-pop" aria-label="More" title="More">
+        {% include icons.html name="menu" %}
+      </button>
+      {% include more-menu.html %}
+    </div>
+  </div>
+</header>
+<div class="peaks-rule" aria-hidden="true"></div>

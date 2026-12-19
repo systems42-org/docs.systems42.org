@@ -1,0 +1,26 @@
+# Same entries as _data/nav.yml of systems42.org. Paths starting with / lead to
+# systems42.org; "here" marks this site.
+primary:
+  - title: Idea
+    url: /idea/
+  - title: Docs
+    here: true
+  - title: Training
+    url: /training/
+  - title: Consulting
+    url: /consulting/
+  - title: Blog
+    url: /blog/
+more:
+  - title: Get started
+    url: /get-started/
+    note: The user's guide, from the release in early 2027
+  - title: Publications
+    url: /publications/
+    note: Articles, talks and books
+  - title: Examples
+    url: /examples/
+    note: Projects run through the cycle
+  - title: About
+    url: /about/
+    note: The people behind systems42

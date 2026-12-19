@@ -1,0 +1,33 @@
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="brand"><img src="{{ '/assets/img/logo.svg' | relative_url }}" alt="" width="30" height="30">systems<span class="num">42</span></div>
+      <p>Where AI meets engineering discipline. Built on req42 and arc42.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul>
+        {% for item in site.data.nav.primary %}<li>{% if item.here %}<a href="{{ '/' | relative_url }}">{% else %}<a href="{{ site.main_site }}{{ item.url }}">{% endif %}{{ item.title }}</a></li>{% endfor %}
+        {% for item in site.data.nav.more %}<li>{% if item.here %}<a href="{{ '/' | relative_url }}">{% else %}<a href="{{ site.main_site }}{{ item.url }}">{% endif %}{{ item.title }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h4>42 family</h4>
+      <ul>
+        {% for m in site.data.family %}{% unless m.here %}<li><a href="{{ m.url }}">{{ m.host }}</a></li>{% endunless %}{% endfor %}
+        <li><a href="https://quality.arc42.org">quality.arc42.org</a></li>
+        <li><a href="{{ site.main_site }}/family/">The 42 family</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="{{ site.main_site }}/imprint/">Imprint</a></li>
+        <li><a href="{{ site.main_site }}/privacy/">Privacy</a></li>
+        <li><a href="{{ site.main_site }}/license/">License</a></li>
+        <li><a href="https://github.com/systems42-org/docs.systems42.org">Source on GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><div class="copy">© {{ site.time | date: "%Y" }} Peter Hruschka, Peter Gerstbach, Gernot Starke. Content CC BY 4.0 unless stated otherwise.</div></div>
+</footer>

@@ -1,0 +1,1 @@
+{% if include.item.here %}<a href="{{ '/' | relative_url }}" aria-current="page">{% else %}<a href="{{ site.main_site }}{{ include.item.url }}">{% endif %}{{ include.item.title }}{% if include.item.note %}<small>{{ include.item.note }}</small>{% endif %}</a>

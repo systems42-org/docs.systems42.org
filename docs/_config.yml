@@ -1,0 +1,8 @@
+# Built by GitHub Pages itself (Settings > Pages: branch main, folder /docs),
+# with its older Jekyll 3. So: plain CSS, no Sass, no extra plugins.
+title: systems42 docs
+url: "https://docs.systems42.org"
+baseurl: ""
+lang: en
+main_site: "https://systems42.org"
+markdown: kramdown
