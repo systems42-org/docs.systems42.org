@@ -13,3 +13,10 @@
 <link rel="preload" href="{{ '/assets/fonts/AtkinsonHyperlegibleNext-variable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 {% assign sheets = "tokens,base,chrome,page" | split: "," %}{% for s in sheets %}<link rel="stylesheet" href="{{ '/assets/css/' | append: s | append: '.css' | relative_url }}">
 {% endfor %}
+{% if jekyll.environment == "production" %}<!-- Privacy-friendly analytics by Plausible: no cookies, no personal data; see systems42.org/privacy/ -->
+<script async src="https://plausible.io/js/pa-NxxPr8eVdYxt9kM38Im2_.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+{% endif %}
