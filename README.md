@@ -2,7 +2,7 @@
 
 [![docs.systems42.org: user guide and reference for systems42 (in progress)](docs/assets/img/og-image.png)](https://docs.systems42.org)
 
-User guide and reference documentation of [systems42](https://systems42.org). So far a placeholder page.
+User guide and reference documentation of [systems42](https://systems42.org). For now the site links to the guides in the [systems42 repository](https://github.com/systems42-org/systems42/tree/main/sys42/method); they move here step by step.
 
 The site lives in `docs/`. GitHub Pages builds that folder on every push to `main` with its built-in Jekyll 3 (Settings > Pages: branch `main`, folder `/docs`).
 
