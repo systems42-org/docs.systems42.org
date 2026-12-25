@@ -4,6 +4,8 @@
 
 User guide and reference documentation of [systems42](https://systems42.org). For now the site links to the guides in the [systems42 repository](https://github.com/systems42-org/systems42/tree/main/sys42/method); they move here step by step.
 
+**[Outline and drafts](drafts/README.md):** the proposed structure of the documentation, with links to the pages written so far. Drafts live in `drafts/` and are not published.
+
 The site lives in `docs/`. GitHub Pages builds that folder on every push to `main` with its built-in Jekyll 3 (Settings > Pages: branch `main`, folder `/docs`).
 
 The layout is taken from [systems42.org-site](https://github.com/systems42-org/systems42.org-site). `docs/assets/css/` holds that site's `_sass/` partials as plain CSS, because the built-in Jekyll cannot compile them. When the look or the navigation changes there, change it here too.
