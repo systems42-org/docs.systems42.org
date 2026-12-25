@@ -5,4 +5,10 @@ url: "https://docs.systems42.org"
 baseurl: ""
 lang: en
 main_site: "https://systems42.org"
+description: "User guide and reference for systems42 (in progress)."
+# Default link preview image (1280x640), same as the repo's social preview.
+og_image: /assets/img/og-image.png
+og_image_width: 1280
+og_image_height: 640
+og_image_alt: "docs.systems42.org: user guide and reference for systems42 (in progress). Where AI meets engineering discipline."
 markdown: kramdown

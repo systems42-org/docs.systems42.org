@@ -2,7 +2,7 @@
 layout: page
 title: Documentation
 lede: How systems42 works and how to use it.
-description: "Documentation of systems42: user guide and reference. To be done."
+description: "Documentation of systems42: user guide and reference, in progress."
 permalink: /
 toc:
   - {title: User guide, id: user-guide}
